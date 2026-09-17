@@ -20,7 +20,11 @@ const searchIndex = posts.map((post) => ({
 const indexJson = JSON.stringify(searchIndex).replace(/</g, "\\u003c");
 ---
 
-<BaseLayout title="Search" description="Search The Tech Teacher posts by title, content, category, and tags.">
+<BaseLayout
+  title="Search"
+  description="Search The Tech Teacher posts by title, content, category, and tags."
+  noindex
+>
   <section class="section container">
     <div class="section-header">
       <div>

@@ -4,7 +4,16 @@ import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
   site: "https://thetechteacher.co.za",
-  integrations: [mdx(), sitemap()],
+  trailingSlash: "always",
+  integrations: [
+    mdx(),
+    sitemap({
+      filter: (page) => {
+        const pathname = new URL(page).pathname;
+        return pathname !== "/about/" && pathname !== "/search/";
+      }
+    })
+  ],
   markdown: {
     shikiConfig: {
       theme: "github-light"

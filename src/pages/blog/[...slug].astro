@@ -77,7 +77,6 @@ const schema = {
         </time>
         <a href={getCategoryUrl(post.data.category)}>{post.data.category}</a>
         <span>{readingTime} min read</span>
-        {post.data.originalUrl && <a href={post.data.originalUrl}>Original Blogger post</a>}
       </div>
       <ul class="tag-list">
         {post.data.tags.map((tag) => <li><a class="tag" href={getTagUrl(tag)}>{tag}</a></li>)}

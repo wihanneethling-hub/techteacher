@@ -7,6 +7,7 @@ interface Props {
   image?: string;
   canonical?: string;
   ogType?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -14,11 +15,12 @@ const {
   description = "Practical education technology notes, guides, and classroom ideas.",
   image = "/assets/tech-teacher-logo-wide.png",
   canonical,
-  ogType = "website"
+  ogType = "website",
+  noindex = false
 } = Astro.props;
 
 const pageTitle = title === "The Tech Teacher" ? title : `${title} | The Tech Teacher`;
-const canonicalUrl = canonical ? new URL(canonical, Astro.site).toString() : Astro.url.href;
+const canonicalUrl = new URL(canonical ?? Astro.url.pathname, Astro.site).toString();
 const ogImage = new URL(image, Astro.site).toString();
 const navItems = [
   ["Home", "/"],
@@ -36,6 +38,7 @@ const navItems = [
     <meta charset="UTF-8" />
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width" />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
