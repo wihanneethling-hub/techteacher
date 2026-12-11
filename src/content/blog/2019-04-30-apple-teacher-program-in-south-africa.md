@@ -1,5 +1,5 @@
 ---
-title: "Apple Teacher Program in South Africa"
+title: "Apple Teacher in South Africa: How to get started"
 date: "2019-04-30"
 slug: "apple-teacher-program-in-south-africa"
 category: "Leadership"
@@ -7,33 +7,25 @@ tags:
   - "Apple Teacher"
   - "professional learning"
   - "teacher development"
-description: "A quick introduction and some thought on the Apple Teacher program recently made available to South African teachers."
+description: "Learn how to become an Apple Teacher in South Africa, earn six badges on iPad or Mac, and start a small-group training programme at your school."
 draft: false
 originalUrl: "https://www.thetechteacher.co.za/2019/04/apple-teacher-program-in-south-africa.html"
 ---
-p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'}
-p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; min-height: 14.0px}
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdOMQaFO0NUEzXRJbm6MKKREe0H4q0quApX30Pi-mK8ILQ4E1YeE5jdfFQy2d1Ter8MZHUsiRYI7ow7dwy_zyV6VlWoi_YvcQDOyVpGysjk8d-XEBkvOm5OeZK8NeS5y1cuTf0VUKw-Fvk/s320/Screenshot+2019-04-30+at+10.57.08.png)
-## 
-Apple Teacher Program
+*Originally published in April 2019. Updated 11 December 2026.*
 
-As an Apple Professional Learning Specialist, I was very excited to hear that Apple had finally launched their [online Teacher Training](https://appleteacher.apple.com/#/home/resources) program in South Africa. I think that recognising teachers who are confident in using technology in the classroom is vital. When teachers know they are rewarded for their expertise, they are more likely to invest the time and energy into developing themselves. 
+[Apple Teacher](https://education.apple.com/learning-center/T006360A-en_EMEIA) is Apple's free, self-paced professional learning programme for educators who use iPad or Mac. It's available in English in South Africa. To become a recognised Apple Teacher, you earn six badges in either the iPad or Mac pathway. You don't have to complete both.
 
-The [Google Certified Teacher ](https://teachercenter.withgoogle.com/certification)program has been available for quite some time, and Microsoft also has its [Online Education Portal ](https://education.microsoft.com/courses-and-resources/courses)where teachers can register and take free courses to improve their skills. Both of these have their benefits, but if you're an iPad house then Apple's offering just makes sense. It also has the added benefit of breaking down the Certification into 8 "badges" which you can take one at a time, as opposed to Google's 3-hour long exam!
+## How to get started
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkkistmemR1VMDDk1AFoeI9oJVjETqerYIKH8iuuxbUJnXHA4ubFpXSdfvaFp7Q3-Z38BPA8M4g8DZb4QCs7z3yO3lTGpWRysMyMrWgxjpfiC9neKAJI7ud1T3s271Xh88wlUhGV7Hh-58/s400/neonbrand-426918-unsplash.jpg)
+1. **Visit the [Apple Education Community](https://education.apple.com/).** You can browse the learning materials without signing in. Sign in to earn badges. [Apple recommends a personal Apple Account](https://education.apple.com/get-help), but an eligible school-managed account also works if it has an instructor, manager or administrator role. Student-role accounts don't qualify.
+2. **Choose iPad or Mac.** Start with the device you actually teach with. The [Learning Center](https://education.apple.com/learning-center/T038121A-en_EMEIA) includes tutorials and activities for the device itself and apps such as Pages, Keynote, Numbers, iMovie and GarageBand.
+3. **Try a skill, then do the quiz.** Passing a quiz earns a badge. Complete all six on your chosen pathway and Apple gives you a Certificate of Recognition and the Apple Teacher logo.
 
-I run daily sessions with my teachers and we have started working through the Apple Teacher Program in small groups of 3 or 4. I find this works very well; better than simply giving them the link to the online resources and hoping that they would just go about their business and follow the program at their own pace. There are obviously some people who would be comfortable with this self-paced approach and might even prefer it, but for the most part teachers are busy people and having a dedicated time set aside for development makes it so much easier. They also enjoy working next to others and learning together - the social aspect of learning can not be underestimated!
+## How I'd run it at a school
 
-I must also applaud Apple for the effort they put into developing the material. I often have to write my own course material to fit the needs of the people I train, but so far the Apple resources have proven amazing and I only use my own iPad to demonstrate what I want them to do - the rest is taken directly from [appleteacher.apple.com](http://appleteacher.apple.com/).
+When I introduced Apple Teacher at my school, I worked with teachers in groups of three or four. Giving them a link was the easy part. Setting aside time to sit together, try something and help one another was what made it work. Some were happy to go at their own pace, but many appreciated having a colleague next to them when they got stuck.
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQCmgOMPM5MObE8LbxpGOBfGBmPGRDz4dxzYgyJUVKXdCH-kcxvWmvpxM6KqtTzvbOVWag2bkn53Lt7xdh1UEy1zHgFIUZtJjA6M6sHCHfEetHGkyWKBpERYkso__ck1_I9OL9X3KZU0mg/s400/Screenshot+2019-04-30+at+11.01.46.png)
+I'd start with one short session and a task teachers can use in their own lessons. For example, use Keynote to make a three-slide explanation of a concept, then record a short voiceover. Let teachers adapt the example to their subject and give them time to compare what they made. The badge gives people a milestone; the lesson they can teach next week gives them a reason to come back.
 
-To get started, you have to sign in to the website using your AppleID. You must use your personal ID for this - a Managed ID issued by your school will not work. From the outset, you get to choose if you want to focus on iPad or Mac, and then you progress through earning badges in different categories. To earn a badge, you have to achieve 80% in a short 5 question quiz about the section. Once you have completed all 8 badges, you earn your Apple Teacher Certificate. Even adults like to achieve success, and seeing teachers earn their first badge and the sense of pride that goes along with it is refreshing!
-
-Some of the terminology in the quiz may prove to be little tricky but do not let this put you off. I have had teachers get an answer wrong because they did not understand the proper names of things, even though they knew how to accomplish the given task. If you fail a section, you can always try again!
-
-If you haven’t yet considered introducing this in your school, I encourage you to have a look for yourself. You won't be disappointed!
-
-![](https://render.bitstrips.com/v2/cpanel/d49074c3-3940-476e-9a43-d34df45b71af-f1d28344-fc77-40c6-883d-ec5a198cabba-v1.png?transparent=1&palette=1)
+If you lead professional learning, give the group time to report back on what actually worked in class. That's the conversation I'd rather have than simply counting how many badges staff earned. It also connects to a bigger question I've written about before: [why training teachers is different from teaching kids](/blog/training-teachers-vs-teaching-kids/).
