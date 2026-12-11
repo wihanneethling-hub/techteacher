@@ -24,6 +24,7 @@ const canonicalUrl = new URL(canonical ?? Astro.url.pathname, Astro.site).toStri
 const ogImage = new URL(image, Astro.site).toString();
 const navItems = [
   ["Home", "/"],
+  ["Blog", "/blog/"],
   ["AI", "/ai/"],
   ["Technology", "/technology/"],
   ["Leadership", "/leadership/"],

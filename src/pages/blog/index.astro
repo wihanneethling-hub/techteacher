@@ -1,23 +1,41 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import LatestPost from "../../components/LatestPost.astro";
 import PostCard from "../../components/PostCard.astro";
 import { getPublishedPosts } from "../../lib/posts";
 
-const posts = await getPublishedPosts();
+const [latestPost, ...olderPosts] = await getPublishedPosts();
 ---
 
 <BaseLayout title="Blog Archive" description="All posts from The Tech Teacher.">
-  <section class="section container">
-    <div class="section-header">
-      <div>
-        <p class="eyebrow">Archive</p>
-        <h1 style="max-width:none; font-size:clamp(2.6rem, 6vw, 4.8rem);">Blog posts</h1>
-        <p>All published writing, sorted newest first. Use search for title, content, category, and tag filtering.</p>
+  <section class="container blog-index">
+    <div class="archive-header">
+      <h1>Blog posts</h1>
+      <a class="button secondary" href="/search/">Search posts</a>
+    </div>
+    {latestPost && <LatestPost post={latestPost} />}
+
+    <section class="older-posts" aria-labelledby="older-posts-heading">
+      <h2 id="older-posts-heading">Earlier posts</h2>
+      <div class="post-grid">
+        {olderPosts.map((post) => <PostCard post={post} />)}
       </div>
-      <a class="button secondary" href="/search/">Search archive</a>
-    </div>
-    <div class="post-grid">
-      {posts.map((post) => <PostCard post={post} />)}
-    </div>
+    </section>
   </section>
 </BaseLayout>
+
+<style>
+  .blog-index { padding-block: clamp(16px, 4vw, 44px) clamp(40px, 6vw, 72px); }
+  .archive-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin-bottom: clamp(12px, 2vw, 22px);
+  }
+  .archive-header h1 { max-width: none; margin: 0; font-size: clamp(1.45rem, 4vw, 2.85rem); }
+  .archive-header a { min-height: 44px; padding: 8px 14px; }
+  .older-posts { margin-top: clamp(32px, 5vw, 64px); }
+  .older-posts h2 { margin-bottom: 18px; }
+</style>

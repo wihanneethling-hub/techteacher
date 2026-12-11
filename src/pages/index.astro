@@ -1,45 +1,46 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import LatestPost from "../components/LatestPost.astro";
 import PostCard from "../components/PostCard.astro";
 import { categories, getPublishedPosts } from "../lib/posts";
 
 const posts = await getPublishedPosts();
-const featuredPosts = posts.slice(0, 3);
+const [latestPost, ...olderPosts] = posts;
+const recentPosts = olderPosts.slice(0, 3);
 ---
 
 <BaseLayout>
-  <section class="hero">
-    <div class="hero-feature container">
-      <div class="hero-copy">
-        <h1 class="sr-only">The Tech Teacher</h1>
-        <div class="hero-brand-stack">
-          <img class="hero-logo" src="/assets/tech-teacher-wordmark.png" alt="The Tech Teacher" width="820" height="419" />
-          <img class="hero-tagline" src="/assets/tech-teacher-tagline.png" alt="Learn. Share. Inspire." width="600" height="69" />
-        </div>
-        <p class="eyebrow">Education technology, made practical</p>
-        <p class="lead">
-          Classroom-tested notes on digital tools, teaching workflows, learner support, and the useful side of technology in education.
-        </p>
+  <section class="container home-opening" aria-label="Introduction and latest writing">
+    <header class="home-intro">
+      <h1 class="sr-only">The Tech Teacher</h1>
+      <div class="home-brand">
+        <img src="/assets/tech-teacher-wordmark.png" alt="" width="820" height="419" />
+        <img src="/assets/tech-teacher-tagline.png" alt="Learn. Share. Inspire." width="600" height="69" />
       </div>
-      <figure class="hero-photo">
-        <img src="/assets/classroom-ipads-hero.webp" alt="A teacher helping a learner use a tablet in a classroom." width="1280" height="683" />
-      </figure>
-    </div>
+      <p class="eyebrow">Education technology, made practical</p>
+      <p class="home-intro-copy">
+        Classroom-tested notes on digital tools, teaching workflows, learner support, and the useful side of technology in education.
+      </p>
+    </header>
+    {latestPost && <LatestPost post={latestPost} showImage={false} />}
   </section>
 
   <section class="section container">
     <div class="section-header">
       <div>
-        <p class="eyebrow">Latest writing</p>
-        <h2>Recent posts</h2>
+        <h2>More recent posts</h2>
         <p>Short, readable posts for educators who want technology to support better learning without adding clutter.</p>
       </div>
       <a class="button secondary" href="/blog/">View archive</a>
     </div>
     <div class="post-grid">
-      {featuredPosts.map((post) => <PostCard post={post} />)}
+      {recentPosts.map((post) => <PostCard post={post} />)}
     </div>
   </section>
+
+  <figure class="container home-classroom">
+    <img src="/assets/classroom-ipads-hero.webp" alt="A teacher helping a learner use a tablet in a classroom." width="1280" height="683" loading="lazy" decoding="async" />
+  </figure>
 
   <section class="section contact-band" id="contact">
     <div class="container">
@@ -77,3 +78,82 @@ const featuredPosts = posts.slice(0, 3);
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .home-opening {
+    display: grid;
+    gap: 12px;
+    padding-top: clamp(12px, 2.5vw, 34px);
+  }
+
+  .home-intro {
+    align-self: center;
+  }
+
+  .home-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+  }
+
+  .home-brand img {
+    height: auto;
+    mix-blend-mode: multiply;
+  }
+
+  .home-brand img:first-child { width: 98px; }
+  .home-brand img:last-child { width: 126px; }
+
+  .home-intro .eyebrow {
+    margin: 0 0 4px;
+    font-size: 0.76rem;
+    line-height: 1.3;
+  }
+
+  .home-intro-copy {
+    margin: 0;
+    max-width: 48ch;
+    color: #48566a;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .home-classroom {
+    margin-block: 0 clamp(32px, 5vw, 60px);
+  }
+
+  .home-classroom img {
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+    border-radius: var(--radius);
+    object-fit: cover;
+  }
+
+  @media (max-width: 360px) {
+    .home-opening { gap: 8px; padding-top: 8px; }
+    .home-brand img:first-child { width: 72px; }
+    .home-intro-copy { font-size: 0.84rem; }
+  }
+
+  @media (min-width: 821px) {
+    .home-opening {
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      align-items: stretch;
+      gap: clamp(24px, 4vw, 54px);
+    }
+
+    .home-brand {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+
+    .home-brand img:first-child { width: 240px; }
+    .home-brand img:last-child { width: 200px; }
+    .home-intro .eyebrow { font-size: 0.82rem; margin-bottom: 8px; }
+    .home-intro-copy { font-size: 1.02rem; line-height: 1.55; }
+  }
+</style>

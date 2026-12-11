@@ -1,0 +1,63 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { getPostUrl } from "../lib/posts";
+
+interface Props {
+  post: CollectionEntry<"blog">;
+  showImage?: boolean;
+}
+
+const { post, showImage = true } = Astro.props;
+const image = showImage ? post.data.image : undefined;
+const date = post.data.date.toLocaleDateString("en-ZA", {
+  year: "numeric",
+  month: "short",
+  day: "numeric"
+});
+---
+
+<article class:list={["latest-post", { "has-image": image }]} aria-labelledby="latest-post-title">
+  <div class="latest-copy">
+    <p class="latest-label">Latest post</p>
+    <p class="latest-meta">
+      <time datetime={post.data.date.toISOString()}>{date}</time>
+      <span aria-hidden="true">·</span>
+      <span>{post.data.category}</span>
+    </p>
+    <h2 id="latest-post-title"><a href={getPostUrl(post)}>{post.data.title}<span aria-hidden="true"> ↗</span></a></h2>
+    <p class="latest-description">{post.data.description}</p>
+  </div>
+  {image && (
+    <picture class="latest-image">
+      <source media="(max-width: 700px)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'/%3E" />
+      <img src={image} alt={post.data.imageAlt ?? ""} decoding="async" />
+    </picture>
+  )}
+</article>
+
+<style>
+  .latest-post {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--sky-soft), var(--surface) 80%);
+  }
+  .latest-copy { align-self: center; padding: clamp(16px, 4vw, 48px); }
+  .latest-label, .latest-meta { margin: 0 0 6px; font-size: 0.84rem; }
+  .latest-label { color: var(--brand-strong); font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+  .latest-meta { color: #48566a; }
+  .latest-copy h2 { margin: 8px 0 12px; font-size: clamp(1.45rem, 3.25vw, 2.85rem); line-height: 1.12; overflow-wrap: anywhere; }
+  .latest-copy h2 a { color: inherit; text-decoration: none; }
+  .latest-copy h2 a span { color: var(--brand-strong); font-size: 0.65em; }
+  .latest-copy h2 a:hover, .latest-copy h2 a:focus-visible { text-decoration: underline; }
+  .latest-description { max-width: 58ch; margin: 0; line-height: 1.5; }
+  .latest-image { display: none; }
+
+  @media (min-width: 701px) {
+    .latest-post.has-image { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+    .latest-image { display: block; position: relative; min-height: 260px; }
+    .latest-image img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+  }
+</style>
