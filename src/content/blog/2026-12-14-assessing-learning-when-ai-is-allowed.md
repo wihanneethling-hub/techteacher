@@ -18,13 +18,13 @@ I remember the stress when Google first came onto the scene and made it easy for
 
 But we found ways to adapt. A learner could look up a fact, but we could still ask them to compare two sources, explain which one they trusted, or critique the one they didn’t. Questions to assess understanding didn’t disappear, but rather some of them got better!
 
-Now here we are again, but this time x200. AI raises the stakes massively because it can write the explanation as well as find information. That’s a pretty big difference! But, before we pull our hair out, I think we can solve this too. It takes some creativity about what we ask learners to do, as well as when we ask them to do it ***on their own***.
+Now here we are again, but this time x200. AI raises the stakes massively because it can now also write the explanation, not just find information. That’s a pretty big difference!
 
-Imagine two learners hand in equally good explanations of photosynthesis. Both use the right words. Now ask each learner, ***without a device***, what would happen if the plant spent the day in a dark cupboard. One explains why it would make less glucose. The other tells you the plant gets its food from the soil.
+Imagine two learners hand in equally good explanations of photosynthesis. Both have used the right words. Now ask each learner, ***without a device***, what would happen if the plant spent the day in a dark cupboard. One might explain why it would make less glucose. The other could tell you the plant gets its food from the soil.
 
-The two written answers looked the same. Yet what they understood was quite different.
+The two written answers looked the same. BUT what they understood was quite different.
 
-When AI is allowed for part of an assignment, I think we need to decide upfront what the finished work can tell us and what we still need to check. If the aim is to see whether a learner understands a concept, give them a small chance to use that concept independently. You can then still let them use feedback to improve their work along the way.
+When AI is allowed for part of an assignment, it’s important to decide upfront what the finished work can tell us and what still needs checking. If the aim is to see whether a learner understands a concept, give them a small chance to use that concept independently. You can then still let them use feedback to improve their work along the way.
 
 ## A Grade 8 example you can try
 
