@@ -32,7 +32,7 @@ Photosynthesis is part of [Grade 8 Term 1 Natural Sciences curriculum in CAPS](h
 
 1. **Start with a sketch.** On paper, draw and label what a green plant needs for photosynthesis and what it produces. Use arrows or a sentence to show where light fits. Give learners three minutes and keep the first attempt.
 
-2. **Give feedback, not a replacement answer.** Show a sample that says, “A plant takes in water and carbon dioxide to make glucose and oxygen.” Ask what’s missing. If your school allows it, you could also use an approved AI tool to generate a feedback question about this fictional answer. Check it before sharing it. The paper sample covers the same ground, so no learner needs an account or a device. Don’t upload learner work or personal information to get the feedback.
+2. **Ask what’s missing.** Put this answer on the board: “A plant uses water and carbon dioxide to make glucose and oxygen.” Ask the class, “What’s missing from this explanation?” Then send learners back to their own sketches to see whether they’ve shown where light fits.
 
 3. **Ask for one change and a reason.** Get learners to finish the sentence: “I changed ___ because ___.” A learner who already had it right can point to something they kept and explain why. “I added sunlight” is a start; “I added sunlight because it supplies the energy the plant needs to make glucose” tells you more.
 
